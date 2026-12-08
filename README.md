@@ -1,6 +1,6 @@
 # SwiftParcel — Courier Booking & Tracking System
 
-ITUE301 · SET A · Open-Book Practical Examination · CSPIT, CHARUSAT
+ITUE301 · SET A · Open-Book Practical Examination · DEPSTAR, CHARUSAT
 
 ---
 
